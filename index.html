@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="PrimeFlow Plumbing - Professional plumbing, heating and emergency plumbing services.">
+<title>PrimeFlow Plumbing | Professional Plumbing Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#f7f8fa;color:#14202d}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+:root{--navy:#101d2b;--blue:#1689ed;--light:#f3f6f9;--muted:#687787}
+.container{width:min(1160px,90%);margin:auto}
+.topbar{background:#0b1520;color:#cbd5df;padding:11px 0;font-size:12px}
+.topinner{display:flex;justify-content:space-between;gap:15px}
+.topbar strong{color:white}
+header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 3px 18px #1020300d}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:Manrope,sans-serif;font-size:22px;font-weight:800;letter-spacing:-1px;color:var(--navy)}
+.logo span{color:var(--blue)}
+.logo small{display:block;font-size:9px;letter-spacing:3px;color:#82909e;font-weight:700}
+.navlinks{display:flex;gap:30px;align-items:center;font-size:13px;font-weight:600}
+.navlinks a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 23px;background:var(--blue);color:#fff;font-size:13px;font-weight:700;border-radius:4px;transition:.25s}
+.btn:hover{background:#0871cc;transform:translateY(-2px)}
+.hero{background:var(--navy);color:white;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;min-height:600px;align-items:center;gap:35px}
+.hero-content{padding:75px 0}
+.eyebrow{color:#46a8fa;font-size:11px;font-weight:800;letter-spacing:3px;text-transform:uppercase;margin-bottom:22px}
+.hero h1{font-family:Manrope,sans-serif;font-size:clamp(43px,5.3vw,68px);line-height:1.08;letter-spacing:-3px;margin-bottom:23px}
+.hero h1 span{color:#46a8fa}
+.hero p{font-size:16px;line-height:1.8;color:#b8c5d1;max-width:490px;margin-bottom:32px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.btn-outline{border:1px solid #607080;color:#fff;padding:14px 23px;border-radius:4px;font-size:13px;font-weight:700}
+.hero-image{height:470px;border-radius:5px;overflow:hidden;position:relative}
+.hero-image img{width:100%;height:100%;object-fit:cover}
+.hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101d2b50,transparent 50%)}
+.hero-tag{position:absolute;z-index:2;bottom:24px;left:24px;background:white;color:var(--navy);padding:17px 20px;border-left:4px solid var(--blue)}
+.hero-tag strong{display:block;font-size:14px}
+.hero-tag span{font-size:11px;color:var(--muted)}
+.trust{background:white;padding:26px 0;border-bottom:1px solid #e8edf1}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.trust-item{text-align:center;border-right:1px solid #e6ebef}
+.trust-item:last-child{border:0}
+.trust-item strong{display:block;font-size:15px;margin-bottom:5px}
+.trust-item span{font-size:11px;color:var(--muted)}
+section{padding:95px 0}
+.section-head{text-align:center;max-width:650px;margin:0 auto 45px}
+.section-head .eyebrow{margin-bottom:13px}
+.section-head h2{font-family:Manrope,sans-serif;font-size:clamp(30px,4vw,43px);letter-spacing:-1.7px;margin-bottom:14px}
+.section-head p{color:var(--muted);font-size:14px;line-height:1.8}
+.services{background:#fff}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service-card{padding:30px 27px;border:1px solid #e8edf1;border-radius:5px;transition:.25s;background:white}
+.service-card:hover{transform:translateY(-5px);box-shadow:0 15px 40px #172b3c12;border-color:#a6d6ff}
+.service-icon{width:48px;height:48px;background:#eaf5ff;color:var(--blue);display:grid;place-items:center;border-radius:5px;font-size:24px;margin-bottom:22px}
+.service-card h3{font-size:18px;margin-bottom:11px}
+.service-card p{font-size:13px;line-height:1.8;color:var(--muted);margin-bottom:19px}
+.learn{font-size:12px;font-weight:800;color:var(--blue)}
+.about{background:#f2f5f8}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-photo{height:480px;border-radius:5px;overflow:hidden}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.about-content h2{font-family:Manrope,sans-serif;font-size:42px;line-height:1.17;letter-spacing:-1.8px;margin-bottom:20px}
+.about-content p{font-size:14px;line-height:1.9;color:var(--muted);margin-bottom:18px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:26px 0}
+.check{font-size:13px;font-weight:700}
+.check span{color:var(--blue);margin-right:8px}
+.projects{background:white}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project-card{overflow:hidden;border-radius:5px;background:#f5f7f9}
+.project-card img{width:100%;height:235px;object-fit:cover;display:block}
+.project-info{padding:20px}
+.project-info h3{font-size:16px;margin-bottom:6px}
+.project-info p{font-size:12px;color:var(--muted)}
+.cta{background:var(--blue);color:white;padding:65px 0}
+.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}
+.cta h2{font-family:Manrope,sans-serif;font-size:34px;letter-spacing:-1px;margin-bottom:10px}
+.cta p{font-size:14px;color:#e1f1ff}
+.cta .btn{background:white;color:var(--navy)}
+.reviews{background:#f2f5f8}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review-card{padding:28px;background:white;border:1px solid #e9edf1;border-radius:5px}
+.stars{color:#e9a52d;letter-spacing:3px;margin-bottom:18px}
+.review-card p{font-size:14px;line-height:1.8;color:#596777;margin-bottom:22px}
+.review-card strong{font-size:13px}
+.contact{background:white}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px}
+.contact-copy h2{font-family:Manrope,sans-serif;font-size:42px;line-height:1.15;letter-spacing:-1.5px;margin-bottom:20px}
+.contact-copy p{font-size:14px;color:var(--muted);line-height:1.9;margin-bottom:25px}
+.contact-detail{padding:15px 0;border-bottom:1px solid #e8edf1}
+.contact-detail span{display:block;font-size:11px;color:var(--muted);margin-bottom:5px}
+.contact-detail strong{font-size:15px}
+.contact-form{padding:32px;background:#f4f7fa;border-radius:5px}
+.contact-form h3{font-size:22px;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px}
+.field input,.field textarea,.field select{width:100%;padding:14px;border:1px solid #dce3e9;border-radius:3px;background:white;font:inherit;font-size:13px;outline:none}
+.field input:focus,.field textarea:focus{border-color:var(--blue)}
+.field textarea{height:110px;resize:vertical}
+.contact-form button{border:0;cursor:pointer;width:100%}
+footer{background:#0b1520;color:white;padding:50px 0 25px}
+.footer-top{display:flex;justify-content:space-between;gap:25px;padding-bottom:35px}
+.footer-top p{color:#9cabb9;font-size:13px;margin-top:14px;max-width:330px;line-height:1.8}
+.footer-links{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;color:#c5d0d9}
+.copyright{border-top:1px solid #293643;padding-top:22px;color:#8393a1;font-size:11px}
+@media(max-width:800px){
+.nav{height:70px}
+.navlinks{display:none}
+.hero-grid{grid-template-columns:1fr;padding-bottom:45px}
+.hero-content{padding:65px 0 10px}
+.hero-image{height:350px}
+.trust-grid{grid-template-columns:1fr 1fr;row-gap:25px}
+.trust-item:nth-child(2){border:0}
+section{padding:70px 0}
+.service-grid,.project-grid,.review-grid{grid-template-columns:1fr 1fr}
+.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}
+.about-photo{height:350px}
+.cta-inner{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:520px){
+.hero h1{font-size:45px}
+.service-grid,.project-grid,.review-grid{grid-template-columns:1fr}
+.trust-item strong{font-size:13px}
+.about-content h2,.contact-copy h2{font-size:35px}
+.checks{grid-template-columns:1fr}
+.footer-top{flex-direction:column}
+.hero-image{height:290px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+<div class="container topinner">
+<span>PROFESSIONAL PLUMBING SERVICES</span>
+<span><strong>Available for enquiries</strong> · Call our team</span>
+</div>
+</div>
+
+<header>
+<div class="container nav">
+<a href="#" class="logo">PRIME<span>FLOW.</span><small>PLUMBING & HEATING</small></a>
+<nav class="navlinks">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+<a href="#contact" class="btn">GET A QUOTE ↗</a>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div class="hero-content">
+<div class="eyebrow">YOUR LOCAL PLUMBING SPECIALISTS</div>
+<h1>Plumbing done <span>properly.</span></h1>
+<p>From everyday repairs to complete bathroom installations, we deliver dependable plumbing solutions with quality workmanship and attention to every detail.</p>
+<div class="hero-actions">
+<a href="#contact" class="btn">REQUEST A QUOTE ↗</a>
+<a href="#services" class="btn-outline">EXPLORE SERVICES</a>
+</div>
+</div>
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1000&q=85" alt="Modern professionally designed bathroom">
+<div class="hero-tag"><strong>Quality you can rely on.</strong><span>Professional plumbing solutions</span></div>
+</div>
+</div>
+</section>
+
+<div class="trust">
+<div class="container trust-grid">
+<div class="trust-item"><strong>✓ Quality Workmanship</strong><span>Attention to every detail</span></div>
+<div class="trust-item"><strong>◷ Reliable Service</strong><span>Respecting your time</span></div>
+<div class="trust-item"><strong>◇ Honest Pricing</strong><span>Clear quotations</span></div>
+<div class="trust-item"><strong>★ Customer Focused</strong><span>Your satisfaction matters</span></div>
+</div>
+</div>
+
+<section class="services" id="services">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">WHAT WE DO</div>
+<h2>Our Plumbing Services</h2>
+<p>Practical solutions for your home and property. Whatever the job, we focus on getting it done right.</p>
+</div>
+<div class="service-grid">
+<div class="service-card"><div class="service-icon">♨</div><h3>Boiler & Heating</h3><p>Heating system installations, maintenance and repairs to help keep your home comfortable.</p><a href="#contact" class="learn">ENQUIRE NOW →</a></div>
+<div class="service-card"><div class="service-icon">◉</div><h3>Leak Detection & Repairs</h3><p>Finding and fixing leaking pipes, dripping taps and plumbing issues around your property.</p><a href="#contact" class="learn">ENQUIRE NOW →</a></div>
+<div class="service-card"><div class="service-icon">▤</div><h3>Bathroom Installations</h3><p>Professional bathroom fitting, showers, sinks and complete plumbing upgrades.</p><a href="#contact" class="learn">ENQUIRE NOW →</a></div>
+<div class="service-card"><div class="service-icon">↗</div><h3>Pipework & Repairs</h3><p>Pipe replacements, repairs and plumbing improvements for domestic properties.</p><a href="#contact" class="learn">ENQUIRE NOW →</a></div>
+<div class="service-card"><div class="service-icon">◌</div><h3>Tap & Toilet Repairs</h3><p>Repairs and replacements for taps, toilets, flush systems and everyday fittings.</p><a href="#contact" class="learn">ENQUIRE NOW →</a></div>
+<div class="service-card"><div class="service-icon">⌁</div><h3>Emergency Plumbing</h3><p>Get in touch when unexpected plumbing problems need urgent attention.</p><a href="#contact" class="learn">ENQUIRE NOW →</a></div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="container about-grid">
+<div class="about-photo">
+<img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=1000&q=85" alt="Professional tradesperson working on a home improvement project">
+</div>
+<div class="about-content">
+<div class="eyebrow">ABOUT PRIMEFLOW</div>
+<h2>Good service starts with doing things right.</h2>
+<p>At PrimeFlow Plumbing, we believe every customer deserves professional service, honest communication and quality workmanship.</p>
+<p>Whether you're dealing with a small repair or planning a larger installation, our focus is on understanding your needs and delivering a solution that works.</p>
+<div class="checks">
+<div class="check"><span>✓</span>Professional approach</div>
+<div class="check"><span>✓</span>Clear communication</div>
+<div class="check"><span>✓</span>Quality materials</div>
+<div class="check"><span>✓</span>Reliable workmanship</div>
+</div>
+<a href="#contact" class="btn">TALK TO OUR TEAM ↗</a>
+</div>
+</div>
+</section>
+
+<section class="projects" id="projects">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">OUR WORK</div>
+<h2>Projects & Installations</h2>
+<p>A look at the types of plumbing and home improvement projects we can help with.</p>
+</div>
+<div class="project-grid">
+<div class="project-card"><img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=85" alt="Modern bathroom installation"><div class="project-info"><h3>Modern Bathroom</h3><p>Bathroom installation & fitting</p></div></div>
+<div class="project-card"><img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=85" alt="Contemporary bathroom"><div class="project-info"><h3>Bathroom Upgrade</h3><p>Fixtures & plumbing upgrades</p></div></div>
+<div class="project-card"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85" alt="Contemporary home interior"><div class="project-info"><h3>Home Improvements</h3><p>Property improvement work</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="cta">
+<div class="container cta-inner">
+<div><h2>Got a plumbing problem?</h2><p>Let's talk about your project and find the right solution.</p></div>
+<a href="#contact" class="btn">GET IN TOUCH ↗</a>
+</div>
+</section>
+
+<section class="reviews">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">CUSTOMER EXPERIENCE</div>
+<h2>What Customers Value</h2>
+<p>Professional service is about more than just fixing a problem.</p>
+</div>
+<div class="review-grid">
+<div class="review-card"><div class="stars">★★★★★</div><p>"Clear communication, a professional approach and attention to detail make all the difference."</p><strong>Customer experience</strong></div>
+<div class="review-card"><div class="stars">★★★★★</div><p>"A good tradesperson takes the time to understand the job and explain the best solution."</p><strong>Customer experience</strong></div>
+<div class="review-card"><div class="stars">★★★★★</div><p>"Reliable service and quality workmanship are exactly what customers look for."</p><strong>Customer experience</strong></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container contact-grid">
+<div class="contact-copy">
+<div class="eyebrow">LET'S GET STARTED</div>
+<h2>Let's discuss your next project.</h2>
+<p>Need a repair, installation or plumbing advice? Send us an enquiry and tell us a little about the work you need.</p>
+<div class="contact-detail"><span>PHONE</span><strong>0121 XXX XXXX</strong></div>
+<div class="contact-detail"><span>EMAIL</span><strong>hello@primeflowplumbing.co.uk</strong></div>
+<div class="contact-detail"><span>SERVICE AREA</span><strong>Your local area & surrounding locations</strong></div>
+</div>
+<form class="contact-form" id="contactForm">
+<h3>Request a Free Quote</h3>
+<div class="field"><label>Your Name</label><input type="text" placeholder="Full name" required></div>
+<div class="field"><label>Phone Number</label><input type="tel" placeholder="Your contact number" required></div>
+<div class="field"><label>Service Required</label><select required><option value="">Select a service</option><option>Boiler & Heating</option><option>Leak Detection & Repairs</option><option>Bathroom Installation</option><option>Pipework & Repairs</option><option>Tap & Toilet Repairs</option><option>Emergency Plumbing</option><option>Other</option></select></div>
+<div class="field"><label>Tell Us About Your Job</label><textarea placeholder="Describe what you need help with..."></textarea></div>
+<button class="btn" type="submit">SEND ENQUIRY ↗</button>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-top">
+<div><a href="#" class="logo" style="color:white">PRIME<span>FLOW.</span><small>PLUMBING & HEATING</small></a><p>Professional plumbing solutions with a focus on quality, reliability and customer care.</p></div>
+<div class="footer-links"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</div>
+<div class="copyright">© 2026 PrimeFlow Plumbing. Website demonstration. All rights reserved.</div>
+</div>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+alert("Thank you for your enquiry! This is a demo form. Connect an email service to receive real enquiries.");
+});
+</script>
+</body>
+</html>
